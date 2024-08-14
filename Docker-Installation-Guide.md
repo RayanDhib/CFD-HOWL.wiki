@@ -38,4 +38,4 @@ After running the container, the output CGNS file will be available in the examp
 
 ## Troubleshooting
 
-If you encounter any issues, please refer to our [Troubleshooting](https://github.com/RayanDhib/CFD-HOWL/wiki/_new#link-to-troubleshooting) page for help.
+If you encounter any issues, please refer to our [Troubleshooting](https://github.com/RayanDhib/CFD-HOWL/wiki/Troubleshooting) page for help.
