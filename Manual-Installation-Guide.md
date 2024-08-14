@@ -73,4 +73,4 @@ After running the script, the output CGNS file will be available in the director
 
 ## Troubleshooting
 
-If you encounter any issues, please refer to our [Troubleshooting](#link-to-troubleshooting) page for help.
+If you encounter any issues, please refer to our [Troubleshooting](https://github.com/RayanDhib/CFD-HOWL/wiki/Troubleshooting) page for help.
