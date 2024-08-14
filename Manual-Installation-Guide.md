@@ -13,7 +13,7 @@ Before you begin, ensure that your system has the following installed:
 First, clone the CFD-HOWL repository to your local machine:
 
 ```bash
-git clone https://github.com/YourRepository/CFD-HOWL.git
+git clone https://github.com/RayanDhib/CFD-HOWL.git
 cd CFD-HOWL
 ```
 
