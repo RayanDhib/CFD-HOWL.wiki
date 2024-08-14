@@ -37,11 +37,25 @@ For `pyCGNS`, you will need to follow these steps:
    python setup.py install
    ```
 
-## Step 3: Configure `config.json`
+## Step 3: Verify `config.json`
 
-The `config.json` file in the root directory is already configured with the correct paths to run the provided example. It specifies the input directory where the CFmesh file is located and the output directory where the resulting CGNS files will be saved.
+The `config.json` file in the root directory is already configured with the correct paths to run the provided example. The example is the result of the simulation of an inviscid subsonic flow through a channel with a sinusoidal bump in 2D using Flux Reconstruction (P3).
 
-You generally do not need to modify this file unless you move the example files to different locations. However, it's a good idea to verify that the paths match your local setup.
+Here’s how the `config.json` file is set up:
+
+```json
+{
+    "filename": "./examples/example1.CFmesh",
+    "output_filename": "./examples/output1.cgns",
+    "var_names": ["rho", "rhoU", "rhoV", "rhoE"]
+}
+```
+
+- **filename**: Path to the input CFmesh file.
+- **output_filename**: Path where the output CGNS file will be saved.
+- **var_names**: Names of the quantities provided by the CFD solver.
+
+You generally do not need to modify this file unless you move the example files to different locations or you are using different inputs. However, it's a good idea to verify that the paths match your local setup.
 
 ## Step 4: Run CFD-HOWL
 
