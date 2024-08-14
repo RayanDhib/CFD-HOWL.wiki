@@ -16,7 +16,7 @@ CFD-HOWL is a software library designed to efficiently write solution data gener
 
 ## Using Docker
 
-Docker provides an isolated environment to run CFD-HOWL without worrying about dependencies or system configuration. Refer to the [Docker Installation Guide](#link-to-docker-installation-guide) for detailed steps.
+Docker provides an isolated environment to run CFD-HOWL without worrying about dependencies or system configuration. Refer to the [Docker Installation Guide](https://github.com/RayanDhib/CFD-HOWL/wiki/Docker-Installation-Guide) for detailed steps.
 
 ## Manual Installation
 
