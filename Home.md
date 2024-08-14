@@ -31,4 +31,4 @@ CFD-HOWL is designed to enhance the way high-order CFD solutions are written by 
 - **Processing with CFD-HOWL**: CFD-HOWL processes the `CFmesh` file to generate high-order CGNS files.
 - **Output (CGNS)**: The resulting `cgns` files are optimized for accurate representation of high-order data in visualization tools such as ParaView and Tecplot.
 
-We provide instructions on how to run the code using the example we provide on the [Usage Examples](#link-to-usage-examples) page.
+We provide instructions on how to run the code using the example we provide on the [Usage Examples](https://github.com/RayanDhib/CFD-HOWL/wiki/Usage-Examples) page.
