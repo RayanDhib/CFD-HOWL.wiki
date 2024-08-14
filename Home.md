@@ -20,7 +20,7 @@ Docker provides an isolated environment to run CFD-HOWL without worrying about d
 
 ## Manual Installation
 
-If you prefer not to use Docker, you can install CFD-HOWL manually by following the instructions in the [Manual Installation Guide](#link-to-manual-installation-guide).
+If you prefer not to use Docker, you can install CFD-HOWL manually by following the instructions in the [Manual Installation Guide](https://github.com/RayanDhib/CFD-HOWL/wiki/Manual-Installation-Guide).
 
 # Usage Examples
 
