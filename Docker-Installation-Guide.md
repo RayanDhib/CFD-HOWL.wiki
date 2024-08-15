@@ -23,6 +23,7 @@ Next, build the Docker image using the provided Dockerfile. This step will packa
 ```bash
 docker build -t cfd-howl .
 ```
+Note for Linux Users: You may need to use `sudo` to run Docker commands.
 
 ## Step 3: Run the Docker Container
 
