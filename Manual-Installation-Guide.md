@@ -10,7 +10,7 @@ Before you begin, ensure that your system has the following installed:
 
 ## Step 1: Install Python Dependencies
 
-Next, install the required Python packages using `pip3`. These include `numpy` and `scipy`:
+First, install the required Python packages using `pip3`. These include `numpy` and `scipy`:
 
 ```bash
 pip3 install numpy scipy
@@ -26,7 +26,7 @@ This guide provides detailed instructions for various platforms, including the n
 
 ## Step 3: Clone the CFD-HOWL Repository
 
-First, clone the CFD-HOWL repository to your local machine:
+Next, clone the CFD-HOWL repository to your local machine:
 
 ```bash
 git clone https://github.com/RayanDhib/CFD-HOWL.git
