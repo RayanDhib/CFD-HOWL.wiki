@@ -6,11 +6,31 @@ This page provides solutions to common issues you may encounter while installing
 
 **Issue**: You receive a "Permission Denied" error when trying to run Docker commands.
 
-**Solution**: You can resolve this by using `sudo` with your Docker commands:
-```bash
-sudo docker build -t cfd-howl .
-sudo docker run -it --rm -v $(pwd)/examples:/app/examples cfd-howl
-```
+- **Solution** 1: You can resolve this by using `sudo` with your Docker commands:
+
+  ```bash
+  sudo docker build -t cfd-howl .
+  sudo docker run -it --rm -v $(pwd)/examples:/app/examples cfd-howl
+  ```
+
+- **Solution** 2: Alternatively, you can configure your system to allow Docker commands without `sudo` by adding your user to the `docker` group:
+
+  1. Create the `docker` group (if it doesn't already exist):
+     ```bash
+     sudo groupadd docker
+     ```
+
+  2. Add your user to the `docker` group:
+     ```bash
+     sudo usermod -aG docker $USER
+     ```
+
+  3. Apply the group changes by logging out and back in, or by running:
+     ```bash
+     newgrp docker
+     ```
+
+  After this, you should be able to run Docker commands without needing to use `sudo`.
 
 ### 2. **`config.json` Not Found or Misconfigured**
 
