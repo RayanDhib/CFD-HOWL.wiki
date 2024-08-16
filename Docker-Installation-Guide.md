@@ -23,7 +23,7 @@ Next, build the Docker image using the provided Dockerfile. This step will packa
 ```bash
 docker build -t cfd-howl .
 ```
-Note for Linux Users: You may need to use `sudo` to run Docker commands.
+> **Note for Linux Users**: You may need to use `sudo` to run Docker commands. Alternatively, you can follow the steps in our [Troubleshooting Guide](https://github.com/RayanDhib/CFD-HOWL/wiki/Troubleshooting) to configure Docker to run without `sudo`.
 
 ## Step 3: Run the Docker Container
 
