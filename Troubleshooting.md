@@ -40,8 +40,6 @@ sudo docker run -it --rm -v $(pwd)/examples:/app/examples cfd-howl
   This command ensures that the output is saved to the correct local path.
 
 - Double-check the `config.json` file to ensure the output path is correct.
-- Ensure that the input file path is correct and that the input file exists.
-- Review the console output for any error messages that might indicate the cause of the issue.
 
 ---
 
