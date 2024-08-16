@@ -35,21 +35,7 @@ cd CFD-HOWL
 
 ## Step 4: Verify `config.json`
 
-The `config.json` file in the root directory is already configured with the correct paths to run the provided example. The example is the result of the simulation of an inviscid subsonic flow through a channel with a sinusoidal bump in 2D using Flux Reconstruction (P3).
-
-Here’s how the `config.json` file is set up:
-
-```json
-{
-    "filename": "./examples/example1.CFmesh",
-    "output_filename": "./examples/output1.cgns",
-    "var_names": ["rho", "rhoU", "rhoV", "rhoE"]
-}
-```
-
-- **filename**: Path to the input CFmesh file.
-- **output_filename**: Path where the output CGNS file will be saved.
-- **var_names**: Names of the quantities provided by the CFD solver.
+The `config.json` file in the root directory is already configured with the correct paths to run the provided example. The example is the result of the simulation of an inviscid subsonic flow through a channel with a sinusoidal bump in 2D using Flux Reconstruction (P3). For more details, check the [Usage examples](https://github.com/RayanDhib/CFD-HOWL/wiki/Usage-Examples) page.
 
 You generally do not need to modify this file unless you move the example files to different locations or you are using different inputs. However, it's a good idea to verify that the paths match your local setup.
 
