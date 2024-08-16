@@ -8,16 +8,7 @@ Before you begin, ensure that your system has the following installed:
 - **pip3** (Python package installer)
 - **git** (for cloning the repository)
 
-## Step 1: Clone the CFD-HOWL Repository
-
-First, clone the CFD-HOWL repository to your local machine:
-
-```bash
-git clone https://github.com/RayanDhib/CFD-HOWL.git
-cd CFD-HOWL
-```
-
-### Step 2: Install Python Dependencies
+## Step 1: Install Python Dependencies
 
 Next, install the required Python packages using `pip3`. These include `numpy` and `scipy`:
 
@@ -25,13 +16,22 @@ Next, install the required Python packages using `pip3`. These include `numpy` a
 pip3 install numpy scipy
 ```
 
-## Step 3: Install `pyCGNS`
+## Step 2: Install `pyCGNS`
 
 For installing `pyCGNS` and its dependencies (e.g., VTK, HDF5), please follow the official installation guide provided by the `pyCGNS` project:
 
 - **[pyCGNS Installation Guide](https://pycgns.github.io/install.html)**
 
 This guide provides detailed instructions for various platforms, including the necessary system dependencies and installation steps.
+
+## Step 3: Clone the CFD-HOWL Repository
+
+First, clone the CFD-HOWL repository to your local machine:
+
+```bash
+git clone https://github.com/RayanDhib/CFD-HOWL.git
+cd CFD-HOWL
+```
 
 ## Step 4: Verify `config.json`
 
