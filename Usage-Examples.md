@@ -18,7 +18,7 @@ The example provided simulates an inviscid subsonic flow through a channel with 
 
 3. **Output (CGNS)**:
    - The output is a CGNS file saved in the directory specified in `config.json`.
-   - This file can be opened in visualization tools such as ParaView or Tecplot, which are capable of accurately displaying high-order data.
+   - This file can be opened in visualization tools such as ParaView or Tecplot, which are capable of displaying high-order data.
 
 ## Configuration Details
 
@@ -51,4 +51,4 @@ To run this example:
    python main.py
    ```
 
-3. After running the script, check the `./examples/output` directory for the CGNS file. Open this file in ParaView or Tecplot to visualize the results.
+3. After running the script, check the `./examples` directory for the CGNS file. Open this file in ParaView or Tecplot to visualize the results.
