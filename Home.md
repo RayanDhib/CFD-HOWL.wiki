@@ -1,5 +1,7 @@
 Welcome to the official Wiki for **CFD-HOWL: Computational Fluid Dynamics High-Order Writer Library**. This Wiki provides comprehensive documentation to help you get started with CFD-HOWL, including installation instructions, usage examples, and more.
 
+For those interested in understanding the structure of the code and how different components interact, please refer to the [Code Documentation](https://github.com/RayanDhib/CFD-HOWL/wiki/Code-Documentation) page, which provides an overview of the core and support APIs.
+
 # Table of Contents
 
 1. [Introduction](#introduction)
@@ -21,6 +23,9 @@ Docker provides an isolated environment to run CFD-HOWL without worrying about d
 ## Manual Installation
 
 If you prefer not to use Docker, you can install CFD-HOWL manually by following the instructions in the [Manual Installation Guide](https://github.com/RayanDhib/CFD-HOWL/wiki/Manual-Installation-Guide).
+
+---
+**Note:** If you encounter any issues during installation or usage, please visit our [Troubleshooting](https://github.com/RayanDhib/CFD-HOWL/wiki/Troubleshooting) page for solutions to common problems across both Docker and manual installations.
 
 # Usage Examples
 
