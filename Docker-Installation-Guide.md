@@ -1,4 +1,4 @@
-This guide will help you set up and run CFD-HOWL using Docker. Docker provides an isolated environment that ensures all dependencies are correctly installed and the software runs consistently across different systems.
+This guide will help you set up and run CFD-HOWL using Docker. Docker provides an isolated environment that ensures all dependencies are correctly installed, and the software runs consistently across different systems.
 
 # Prerequisites
 
@@ -18,7 +18,7 @@ cd CFD-HOWL
 
 ## Step 2: Build the Docker Image
 
-Next, build the Docker image using the provided Dockerfile. This step will package the application along with all necessary dependencies:
+Next, you can build the Docker image using the provided Dockerfile. This step will package the application along with all necessary dependencies:
 
 ```bash
 docker build -t cfd-howl .
@@ -35,7 +35,7 @@ docker run -it --rm -v $(pwd)/examples:/app/examples cfd-howl
 
 ## Step 4: Review the Output
 
-After running the container, the output CGNS file will be available in the examples directory of your local machine. You can open this file with visualization tools such as ParaView or Tecplot to inspect the high-order data.
+After running the container, the output CGNS file will be available in your local machine's examples directory. To inspect the high-order data, you can open this file with visualization tools such as ParaView or Tecplot.
 
 ## Troubleshooting
 
