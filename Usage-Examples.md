@@ -1,6 +1,6 @@
-This page demonstrates how to use CFD-HOWL with an example that processes simulation data from a CFD solver, specifically [COOLFluiD](https://github.com/andrealani/COOLFluiD). The provided example showcases the workflow of converting high-order CFD solution data into the CGNS format for visualization.
+This page demonstrates how to use CFD-HOWL with examples that process simulation data from different CFD solvers, specifically [COOLFluiD](https://github.com/andrealani/COOLFluiD) and [PyFR](https://github.com/PyFR/PyFR). The provided examples showcase the workflow of converting high-order CFD solution data into the CGNS format for visualization.
 
-## Example: Inviscid Subsonic Flow Through a Channel with a Sinusoidal Bump (2D)
+## Example: 2D Inviscid Subsonic Flow Through a Channel with a Sinusoidal Bump (COOLFluiD)
 
 ### Overview
 
@@ -62,3 +62,66 @@ To run this example:
     cfd-howl
    ```
 4. After running the script, check the `./examples/COOLFluiD` directory for the CGNS file. Open this file in ParaView or Tecplot to visualize the results.
+
+## Example: 2D Euler Vortex Simulation (PyFR)
+
+### Overview
+
+This example simulates a 2D Euler vortex, a common benchmark problem, using PyFR. The initial mesh is refined to 6.4k quadrilateral elements, and the simulation uses a polynomial order of 3 (P3). PyFR's proprietary format `.pyfrs` is used to store the simulation data, which is then processed by CFD-HOWL along with the mesh file `.msh` to convert it to a CGNS format for visualization.
+
+### Workflow
+
+1. **Input Data (pyfrs)**:
+   - The input data for this example is in the proprietary PyFR format `.pyfrs`.
+   - The `config_PyFR.json` file in the `config` directory is pre-configured to point to the location of this input data.
+
+2. **Processing with CFD-HOWL**:
+   - CFD-HOWL reads the input PyFR solution file and processes the high-order data.
+   - The software converts the data into the CGNS format, maintaining high-order accuracy (P3) throughout the process.
+
+3. **Output (CGNS)**:
+   - The output is a CGNS file saved in the directory specified in `config_PyFR.json`.
+   - This file can be visualized using ParaView or Tecplot, which are capable of displaying high-order data.
+
+### Configuration Details
+
+The `config/config_PyFR.json` file is pre-configured as follows:
+
+```json
+{
+    "filename": "./examples/PyFR/euler-vortex-6.4k.pyfrs",
+    "output_filename": "./examples/PyFR/output1.cgns",
+    "var_names": ["rho", "rhoU", "rhoV", "rhoE"]
+}
+```
+
+- **filename**: Path to the input PyFR solution file.
+- **output_filename**: Path where the output CGNS file will be saved.
+- **var_names**: These are the names of the quantities provided by the PyFR solver. In this example, they include:
+  - `rho` (Density)
+  - `rhoU` (Momentum in the x-direction)
+  - `rhoV` (Momentum in the y-direction)
+  - `rhoE` (Energy)
+
+### Running the Example
+
+To run this example:
+
+1. Verify that the `config.json` file is correctly configured to reference `config_PyFR.json`:
+   ```json
+   {
+       "active_config": "./config/config_PyFR.json"
+   }
+
+2. Execute the script directly with Python:
+   ```bash
+   python main.py
+   ```
+3. Alternatively, if you want to run the example using Docker:
+   ```bash
+   docker run -it --rm \
+    -v $(pwd)/examples:/app/examples \
+    -v $(pwd)/config:/app/config \
+    cfd-howl
+   ```
+4. After running the script, check the `./examples/PyFR` directory for the CGNS file. Open this file in ParaView or Tecplot to visualize the results.
