@@ -67,7 +67,7 @@ To run this example:
 
 ### Overview
 
-This example simulates a 2D Euler vortex, a common benchmark problem, using PyFR. The initial mesh is refined to 6.4k quadrilateral elements, and the simulation uses a polynomial order of 3 (P3). PyFR's proprietary format `.pyfrs` is used to store the simulation data, which is then processed by CFD-HOWL along with the mesh file `.msh` to convert it to a CGNS format for visualization.
+This example simulates a 2D Euler vortex, a common benchmark problem, using PyFR. The original setup is based on the example provided by the [PyFR documentation](https://pyfr.readthedocs.io/en/latest/examples.html), specifically the "2D Euler Vortex" case. The initial mesh provided by PyFR consists of 400 quadrilateral elements, which has been refined to 6.4k elements. The simulation uses a polynomial order of 3 (P3). PyFR's proprietary format (`.pyfrs`), used to store the simulation data, along with the mesh file (`.msh`) are processed by CFD-HOWL to convert it to a CGNS format for visualization.
 
 ### Workflow
 
