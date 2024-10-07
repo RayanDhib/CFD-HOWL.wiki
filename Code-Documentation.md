@@ -1,12 +1,12 @@
-This page provides a high-level overview of the core and support APIs implemented within the `writer` folder of CFD-HOWL. It is designed to help users understand the functionality of key modules and classes.
+This page provides a high-level overview of the core and support APIs implemented within the CFD-HOWL's `writer` folder. It is designed to help users understand the functionality of key modules and classes.
 
 ## 1 Core APIs
 
-CFD-HOWL is written in Python and depends on several key libraries, including `pyCGNS`, which interfaces with the CGNS library to write output solution files. Other dependencies like `numpy` and `scipy` assist with I/O processes. Below is a description of the core APIs located in the `writer` folder.
+CFD-HOWL is written in Python and depends on several key libraries, including `pyCGNS`, which interfaces with the CGNS library to write output solution files. Other dependencies like `numpy` and `scipy` assist with I/O processes. Below is a description of the core APIs in the `writer` folder.
 
 ### 1.1 Mesh Upgrade
 
-The mesh upgrade logic is implemented in `writer/mesh_upgrade.py`. This module handles the upgrade of the mesh's geometric order, which is crucial for accurately representing high-order CFD solutions. 
+The mesh upgrade logic is implemented in `writer/mesh_upgrade.py`. This module handles upgrading the mesh's geometric order, which is crucial for accurately representing high-order CFD solutions. 
 
 - **Key Function**: `upgrade_geoOrder`
   - **Description**: Accepts original mesh data (nodes, connectivity, element type) and upgrades it to a specified geometric order.
@@ -15,7 +15,7 @@ The mesh upgrade logic is implemented in `writer/mesh_upgrade.py`. This module h
     - The function `compute_new_nodes_position` calculates the positions of new nodes using geometric shape functions.
     - The `clean_data` function removes unused nodes and updates connectivity indices to maintain the integrity of the upgraded mesh.
 
-Together, these functions facilitate the conversion of a mesh to a higher geometric order, which will allow an enhanced representation of simulation data.
+Together, these functions facilitate the conversion of a mesh to a higher geometric order, allowing an enhanced representation of simulation data.
 
 ### 1.2 Mesh Data
 
@@ -33,7 +33,7 @@ The `solution_processing.py` file handles the transformation of element-based so
 - **Key Function**: `interpolate_to_nodes`
   - **Description**: This function accepts a `MeshData` object and a list of solution data arrays for each element. It interpolates these data arrays to the nodes based on geometric and solution orders.
   - **Process**: 
-    - Iterates over each element, retrieves the solution data, and computes interpolated values at the nodes using precomputed shape functions.
+    - Iterates over each element, retrieves the solution data and computes interpolated values at the nodes using precomputed shape functions.
     - The accumulated values are normalized by the number of contributions to each node, finalizing the node-based solution data.
 
 This ensures that the element-based solution data is accurately transformed into node-based data, ready for further analysis or visualization.
