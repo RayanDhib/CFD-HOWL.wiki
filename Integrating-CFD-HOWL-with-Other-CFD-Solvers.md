@@ -7,7 +7,7 @@ To preserve high-order accuracy and access detailed solution states, CFD-HOWL wo
 
 ## How to Integrate Your CFD Solver with CFD-HOWL
 
-To use CFD-HOWL with another CFD solver, you need to modify two key functions in the `input_data.py` script:
+To use CFD-HOWL with another CFD solver, you need to modify two key functions in the `./writer/input_data.py` script:
 
 - **`read_input_data(filename)`**: This function extracts the nodes, element connectivity, and state variables from the input file. To integrate CFD-HOWL with your CFD solver, modify this function to read your solver’s proprietary format and return the necessary data in the expected format.
 
