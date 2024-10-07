@@ -38,15 +38,23 @@ This page provides solutions to common issues you may encounter while installing
 
 **Solution**:
 - Verify that the `config.json` file is located in the root directory of the CFD-HOWL repository.
-- Ensure that the paths specified in `config.json` match the actual locations of your input and output files.
+- Ensure that `config.json` correctly references the desired configuration file (`config_COOLFluiD.json`, `config_PyFR.json`, or any other custom configuration).
+- Check that the paths specified in the referenced configuration file (`active_config`) match the actual locations of your input and output files.
 - Here’s a sample `config.json` configuration:
   ```json
   {
-      "filename": "./examples/example1.CFmesh",
-      "output_filename": "./examples/output1.cgns",
+      "active_config": "./config/config_COOLFluiD.json"
+  }
+  ```
+- Here’s a sample `config_COOLFluiD.json` configuration:
+  ```json
+  {
+      "filename": "./examples/COOLFluiD/example1.CFmesh",
+      "output_filename": "./examples/COOLFluiD/output1.cgns",
       "var_names": ["rho", "rhoU", "rhoV", "rhoE"]
   }
   ```
+- Make sure that the filenames and paths provided in your configuration files (`config.json` and any referenced configurations) are correct and exist in the specified locations.
 
 ### 3. **CGNS File Not Generated**
 
